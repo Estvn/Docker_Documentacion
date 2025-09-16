@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "fd078d08c5dadbb6",
+    "type": "split",
+    "children": [
+      {
+        "id": "3bf3fc0fecfcb9ce",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cbeedec511c89aa2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DOCKER_REDES/5_GESTION_USUARIOS_DOCKER.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "5_GESTION_USUARIOS_DOCKER"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "58cd282ac723be0d",
+    "type": "split",
+    "children": [
+      {
+        "id": "6295f92aab5529e8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "75c6005293eb7002",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c358c24a34775703",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "stop",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e697deddcf6efc49",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7b2600763d1222cc",
+    "type": "split",
+    "children": [
+      {
+        "id": "a586f4281b051cde",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "42328c2bdd87d533",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "0_INTRODUCTION_DOCKER_COMPOSE.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 0_INTRODUCTION_DOCKER_COMPOSE"
+            }
+          },
+          {
+            "id": "9e58504ac354cc81",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "0_INTRODUCTION_DOCKER_COMPOSE.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 0_INTRODUCTION_DOCKER_COMPOSE"
+            }
+          },
+          {
+            "id": "00128d229be39f3b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "925e029740afb048",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "0_INTRODUCTION_DOCKER_COMPOSE.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 0_INTRODUCTION_DOCKER_COMPOSE"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "cbeedec511c89aa2",
+  "lastOpenFiles": [
+    "7_CORRER_VARIOS_CONTAINERS_NETWORK.md",
+    "8_DOCKER_COMPOSE.md",
+    "DOCKER_REDES/5_GESTION_USUARIOS_DOCKER.md",
+    "DOCKER_REDES/4_REDES_COMPOSE.md",
+    "Pasted image 20250911092441.png",
+    "DOCKER_REDES/CODE/Dockerfile",
+    "DOCKER_REDES/CODE/docker-compose.yaml",
+    "DOCKER_REDES/3_REDES_DOCKER.md",
+    "DOCKER_REDES/1_VOLUMENES_REDES_DOCKER.md",
+    "DOCKER_REDES/2_SEGURIDAD_DOCKER.md",
+    "Pasted image 20250906195658.png",
+    "5_VOLUMENES_DOCKER.md",
+    "3_COMANDOS_COMUNES_DOCKER.md",
+    "0_1_INTRODUCTION_DOCKER_COMPOSE.md",
+    "6_DOCKER_BUILD_PUSH.md",
+    "4_ESCRIBIR_DOCKERFILE.md",
+    "2_IMAGENES_DOCKER.md",
+    "DOCKER_REDES/CODE",
+    "DOCKER_REDES",
+    "CODE/app-video/todo-mysql-data/ibtmp1",
+    "CODE/app-video/todo-mysql-data/305c3f4e8eb3.lower-test",
+    "Pasted image 20250904120637.png",
+    "CODE/app-video/todo-mysql-data/b440bb407a85.lower-test",
+    "CODE/app-video/todo-mysql-data/ea4cc6583562.lower-test",
+    "CODE/app-video/todo-mysql-data/todos",
+    "CODE/app-video/todo-mysql-data/ib_11_25_trunc.log",
+    "Pasted image 20250904120420.png",
+    "Pasted image 20250904110835.png",
+    "Pasted image 20250904110400.png",
+    "Pasted image 20250904110245.png",
+    "Pasted image 20250904104627.png",
+    "Pasted image 20250904103647.png",
+    "Pasted image 20250904094126.png",
+    "CODE/peladonerd/varios/7/README.md",
+    "CODE/peladonerd/varios/6/README.md",
+    "CODE/peladonerd/varios/3/README.md",
+    "CODE/peladonerd/varios/21/README.md",
+    "CODE/peladonerd/varios/2/README.md",
+    "CODE/peladonerd/varios/14/readme.md",
+    "CODE/peladonerd/varios/11/rca.md",
+    "CODE/peladonerd/v2m/13/hello-world/README.md",
+    "CODE/peladonerd/v2m/4/README.md",
+    "CODE/peladonerd/v2m/32/README-traefik.md",
+    "CODE/peladonerd/v2m/3/README.md",
+    "CODE/peladonerd/v2m/11/comandos.md",
+    "CODE/peladonerd/terraform/3/README.md"
+  ]
+}

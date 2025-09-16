@@ -1,0 +1,32 @@
+version: "3.8"
+services:
+  wordpress:
+    image: wordpress # Using the wordpress public image
+    ports:
+      - "8089:80"
+    depends_on:
+      - mysql # Wordpress container depends on mysql container
+    environment: # Here we'll put specific parameters that are specific to WordPress enviroment
+      WORDPRESS_DB_HOST: mysql # Also can pass enviroment variables to not pass static values
+      WORDPRESS_DB_USER: root
+      WORDPRESS_DB_PASSWORD: "coffee"
+      WORDPRESS_DB_NAME: wordpress
+    networks:
+      ohyeah:
+        ipv4_address: "10.56.1.21"
+
+  mysql:
+    image: "mysql:5.7"
+    environment:
+      MYSQL_DATABASE: wordpress
+      MYSQL_ROOT_PASSWORD: "coffee"
+    volumes: # If we kill the container instance, the data still exists on the host
+      # Create a little partition for this container
+      - ./mysql:/var/lib/mysql
+
+networks:
+  ohyeah:
+    ipam:
+      driver: default
+      config:
+        - subnet: "10.56.1.0/24"
