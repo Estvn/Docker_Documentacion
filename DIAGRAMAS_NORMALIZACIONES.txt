@@ -1,0 +1,12 @@
+DIAGRAMA DE CASOS DE USO
+DIAGRAMAS DE SECUENCIA
+DIAGRAMAS DE FLUJO
+DIAGRAMAS DE OBJETOS
+DIAGRAMAS E-R
+
+1. Normalización de multiples valores en una sola columna
+2. Normalización de tabla de atributos opcionales
+3. Normalización de jerarquía de datos 
+	- Relaciones recursivas
+4. Normalización de herencia de datos 
+	- Relaciones polimorficas
